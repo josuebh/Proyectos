@@ -1,0 +1,21 @@
+# Revisa los proyectos en cada subida. No publica nada: de eso se encarga Pages.
+name: Comprobar
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Atlas de ciberseguridad
+        run: python3 Mundial/atlas-ciberseguridad/comprobar.py
+      - name: La cola de la TF-5
+        run: python3 Canarias/tf5_analisis/herramientas/comprobaciones/verificar_entrega.py

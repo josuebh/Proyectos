@@ -1,0 +1,16 @@
+# Paquetes y libros de trabajo: se quedan en el ordenador
+/Canarias/*.zip
+/Nacional/*.zip
+*.xlsx
+*.docx
+privado/
+
+# De Mundial solo sale esto. El paquete privado del atlas, nunca.
+/Mundial/*
+!/Mundial/README.md
+!/Mundial/atlas-ciberseguridad/
+
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
