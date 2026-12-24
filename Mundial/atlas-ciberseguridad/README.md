@@ -1,9 +1,10 @@
 # Atlas de ciberseguridad
 
+[![Portada del atlas: un globo con los incidentes por territorio](../../recursos/atlas.png)](https://josuebh.github.io/Proyectos/Mundial/atlas-ciberseguridad/)
+
 Qué incidentes hubo entre septiembre y diciembre de 2026, quién los reconoce y qué falta por saber. De Canarias al mundo.
 
-**Verlo:** https://josuebh.github.io/Proyectos/Mundial/atlas-ciberseguridad/
-**Solo Canarias:** https://josuebh.github.io/Proyectos/Mundial/atlas-ciberseguridad/#zona=Canarias
+**[Abrir el atlas](https://josuebh.github.io/Proyectos/Mundial/atlas-ciberseguridad/)** &nbsp;|&nbsp; [Solo Canarias](https://josuebh.github.io/Proyectos/Mundial/atlas-ciberseguridad/#zona=Canarias)
 
 ## Cómo leerlo
 
@@ -11,6 +12,12 @@ Qué incidentes hubo entre septiembre y diciembre de 2026, quién los reconoce y
 - **Cada ficha enlaza su fuente** y dice quién la firma: la entidad, una autoridad, un equipo técnico, la prensa o un agregador.
 - **Lo no confirmado va aparte.** Lo que publican los grupos de extorsión no cuenta como incidente, y no se nombra a las entidades señaladas salvo que ya lo hiciera la prensa.
 - **Las cifras no se suman.** Personas, registros, tarjetas y correos miden cosas distintas.
+
+## La puerta de al lado
+
+De los 70 incidentes documentados sale un patrón: 20 entidades avisaron de algo que no ocurrió en sus sistemas, sino en los de un proveedor. Diez de ellas no dicen en cuál.
+
+<img src="portada-atlas-josuebh.png" width="520" alt="Esquema de puertas abiertas con cuatro proveedores atacados y las 20 entidades que avisaron; diez no dicen qué proveedor">
 
 ## Cómo está hecho
 

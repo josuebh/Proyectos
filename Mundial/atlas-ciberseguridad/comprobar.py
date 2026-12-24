@@ -15,6 +15,7 @@ import sys
 
 RAIZ = Path(__file__).resolve().parent
 PERMITIDOS = {"index.html", "portada.png", "comprobar.py", "README.md", "OFL.txt"}
+IMAGENES = {".png", ".jpg", ".jpeg", ".webp"}         # se pueden añadir imágenes para el README
 CAMPOS = {"fecha", "id", "clase", "ambito", "titulo", "resumen", "url", "tipoFuente", "grupo", "directa", "indirecta",
           "impacto", "tipoFecha", "conocido", "aviso", "canarias", "notaCanarias", "otras"}
 fallos = []
@@ -26,7 +27,7 @@ def exigir(condicion, texto):
 
 
 ficheros = {p.relative_to(RAIZ).as_posix() for p in RAIZ.rglob("*") if p.is_file() and "__pycache__" not in p.parts}
-for sobra in sorted(ficheros - PERMITIDOS):
+for sobra in sorted(f for f in ficheros - PERMITIDOS if "/" in f or Path(f).suffix.lower() not in IMAGENES):
     fallos.append(f"No debería estar aquí: {sobra}")
 exigir("index.html" in ficheros, "Falta index.html")
 
